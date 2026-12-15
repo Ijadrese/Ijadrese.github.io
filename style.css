@@ -22,3 +22,59 @@ h2 {
   align-items: center;
   gap: 20px;
 }
+    padding: 2px 4px;
+    border-bottom: 1px solid #a2a9b1;
+  }
+
+  /* Candidate Grid */
+  .candidate-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 5px;
+  }
+
+  .candidate-table th, .candidate-table td {
+    padding: 4px 2px;
+    border-bottom: 1px solid #eaecf0;
+    vertical-align: top;
+  }
+
+  .candidate-table th {
+    text-align: left;
+    font-weight: bold;
+    width: 30%;
+  }
+
+  /* Party Color Bars */
+  .party-bar {
+    height: 4px;
+    width: 100%;
+    margin-bottom: 4px;
+  }
+
+  /* Candidate Image Placeholder */
+  .candidate-img {
+    width: 85px;
+    height: 105px;
+    object-fit: cover;
+    border: 1px solid #c8ccd1;
+    background-color: #fff;
+  }
+
+  /* Map & Footer Section */
+  .infobox-map {
+    text-align: center;
+    padding: 8px 0;
+    border-top: 1px solid #a2a9b1;
+    border-bottom: 1px solid #a2a9b1;
+  }
+
+  .infobox-footer {
+    width: 100%;
+    font-size: 92%;
+  }
+  .infobox-footer td {
+    padding: 3px 4px;
+    vertical-align: top;
+  }
