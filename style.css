@@ -90,3 +90,7 @@ h2 {
     padding: 3px 4px;
     vertical-align: top;
   }
+.nav-row {
+  background-color: grey;
+  padding: 3px 4px;
+}
